@@ -8,5 +8,8 @@
   "dependencies": ["bluetooth"],
   "documentation": "https://github.com/malmeloo/hass-findmy",
   "issue_tracker": "https://github.com/malmeloo/hass-findmy/issues",
-  "requirements": ["FindMy==0.10.2"]
+  "requirements": [
+    "findmy @ git+https://github.com/sacca97/FindMy.py.git@f2d24c86c3357f93cc19dd605fa9dc34d6d1b1c6",
+    "anisette @ git+https://github.com/sacca97/Anisette.py.git@627c9c663062bd872182b653113759c9d66b7e13"
+  ]
 }
