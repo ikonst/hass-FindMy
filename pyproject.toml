@@ -7,6 +7,13 @@ dependencies = ["homeassistant>=2026.9.3", "findmy>=0.10.2"]
 [dependency-groups]
 dev = ["basedpyright>=1.40.1", "pre-commit>=4.6.2", "ruff>=0.16.8"]
 
+[tool.uv]
+override-dependencies = ["anisette"]
+
+[tool.uv.sources]
+findmy = { git = "https://github.com/sacca97/FindMy.py", rev = "f2d24c86c3357f93cc19dd605fa9dc34d6d1b1c6" }
+anisette = { git = "https://github.com/sacca97/Anisette.py", rev = "627c9c663062bd872182b653113759c9d66b7e13" }
+
 [tool.pyright]
 reportMissingTypeStubs = false
 
